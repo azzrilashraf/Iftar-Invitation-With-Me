@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Iftar With Azril</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #fdfbfb, #ebedee);
+            padding-top: 100px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            margin: 10px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            position: relative;
+        }
+        .yes {
+            background-color: #27ae60;
+            color: white;
+        }
+        .no {
+            background-color: #e74c3c;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🌙 Iftar Invitation 🌙</h1>
+    <p>Awak nak berbuka sekali ngan saya tak? 🥺</p>
+
+    <!-- GANTI NOMBOR WHATSAPP DI BAWAH -->
+    <button class="yes" onclick="accept()">Yes 💚</button>
+    <button class="no" id="noBtn">No ❤️</button>
+
+    <script>
+        function accept() {
+            window.location.href = "https://wa.me/60123456789?text=I%20nak%20berbuka%20dengan%20awak%20🥺";
+        }
+
+        const noBtn = document.getElementById("noBtn");
+
+        noBtn.addEventListener("mouseover", function() {
+            noBtn.style.top = Math.random() * 300 + "px";
+            noBtn.style.left = Math.random() * 300 + "px";
+        });
+    </script>
+
+</body>
+</html>
